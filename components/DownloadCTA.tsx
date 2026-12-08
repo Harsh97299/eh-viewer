@@ -1,103 +1,25 @@
-'use client'
-
-import { useState, useEffect } from 'react'
-import { Download, Lock } from 'lucide-react'
+import { Download } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
 import AnimateIn from './AnimateIn'
 import FloatingPhone from './FloatingPhone'
 
-type State = 'idle' | 'counting' | 'ready'
-
 function AndroidButton({ downloadFile }: { downloadFile?: string }) {
-  const [state, setState] = useState<State>('idle')
-  const [seconds, setSeconds] = useState(10)
-  const progress = ((10 - seconds) / 10) * 100
-
-  useEffect(() => {
-    if (state !== 'counting') return
-    if (seconds <= 0) { setState('ready'); return }
-    const id = setTimeout(() => setSeconds((s) => s - 1), 1000)
-    return () => clearTimeout(id)
-  }, [state, seconds])
-
-  if (!downloadFile) {
-    return (
-      <a
-        href="/download"
-        className="flex items-center gap-4 px-6 py-4 rounded-2xl bg-[#4586F3] text-white
-                   shadow-[0_8px_32px_rgba(69,134,243,0.3)] hover:shadow-[0_12px_40px_rgba(69,134,243,0.4)]
-                   hover:bg-[#2F6FD6] hover:scale-[1.05] active:scale-[0.97] transition-all duration-300 min-w-50"
-      >
-        <Download size={24} />
-        <div className="text-left">
-          <p className="text-[10px] text-white/70 font-normal leading-none mb-0.5">Download</p>
-          <p className="font-bold text-[16px] leading-tight">Android APK</p>
-        </div>
-      </a>
-    )
-  }
-
-  if (state === 'counting') {
-    return (
-      <div className="flex items-center gap-4 px-6 py-4 rounded-2xl bg-[#4586F3]/20 border border-[#4586F3]/30
-                      cursor-not-allowed select-none min-w-50">
-        <Lock size={22} className="text-[#4586F3] shrink-0" />
-        <div className="text-left flex-1">
-          <p className="text-[10px] text-[#5F6368] font-normal leading-none mb-0.5">Please wait…</p>
-          <p className="font-bold text-[16px] leading-tight text-[#202124]">Android APK</p>
-        </div>
-        <span className="ml-auto shrink-0 relative flex items-center justify-center w-10 h-10">
-          <svg className="absolute inset-0 w-full h-full -rotate-90" viewBox="0 0 36 36">
-            <circle cx="18" cy="18" r="15" fill="none" stroke="#E8EAED" strokeWidth="2.5" />
-            <circle
-              cx="18" cy="18" r="15" fill="none"
-              stroke="#4586F3" strokeWidth="2.5"
-              strokeDasharray="94.25"
-              strokeDashoffset={94.25 - (progress / 100) * 94.25}
-              strokeLinecap="round"
-              style={{ transition: 'stroke-dashoffset 0.9s linear' }}
-            />
-          </svg>
-          <span className="text-[12px] font-bold text-[#4586F3] tabular-nums">{seconds}</span>
-        </span>
-      </div>
-    )
-  }
-
-  if (state === 'ready') {
-    return (
-      <a
-        href={`/downloads/${downloadFile}`}
-        download
-        onClick={() => setState('idle')}
-        className="flex items-center gap-4 px-6 py-4 rounded-2xl bg-[#35AA53] text-white
-                   shadow-[0_8px_32px_rgba(53,170,83,0.35)] hover:shadow-[0_12px_40px_rgba(53,170,83,0.45)]
-                   hover:bg-[#2A9147] hover:scale-[1.05] active:scale-[0.97] transition-all duration-300 min-w-50"
-      >
-        <Download size={24} />
-        <div className="text-left">
-          <p className="text-[10px] text-white/80 font-normal leading-none mb-0.5">Tap to download</p>
-          <p className="font-bold text-[16px] leading-tight">Android APK</p>
-        </div>
-      </a>
-    )
-  }
-
   return (
-    <button
-      onClick={() => { setSeconds(10); setState('counting') }}
+    <Link
+      href={downloadFile ? `/download/start?file=${encodeURIComponent(downloadFile)}` : '/download'}
+      rel={downloadFile ? 'nofollow' : undefined}
+      prefetch={downloadFile ? false : undefined}
       className="flex items-center gap-4 px-6 py-4 rounded-2xl bg-[#4586F3] text-white
                  shadow-[0_8px_32px_rgba(69,134,243,0.3)] hover:shadow-[0_12px_40px_rgba(69,134,243,0.4)]
-                 hover:bg-[#2F6FD6] hover:scale-[1.05] active:scale-[0.97] transition-all duration-300 min-w-50
-                 cursor-pointer"
+                 hover:bg-[#2F6FD6] hover:scale-[1.05] active:scale-[0.97] transition-all duration-300 min-w-50"
     >
       <Download size={24} />
       <div className="text-left">
         <p className="text-[10px] text-white/70 font-normal leading-none mb-0.5">Download</p>
         <p className="font-bold text-[16px] leading-tight">Android APK</p>
       </div>
-    </button>
+    </Link>
   )
 }
 
