@@ -5,9 +5,9 @@ import FAQSection from '../../components/FaqSection'
 import Footer from '../../components/Footer'
 
 export const metadata = {
-  title: 'Download EhViewer 1.14.6 APK — Free Manga Reader',
+  title: 'Download EhViewer 1.14.6 APK — Official Manga Comic Viewer App',
   description:
-    'Download EhViewer 1.14.6 APK — free, open-source manga reader for Android. Material Design 3, offline downloads, all flavors. No signup, no ads, no tracking.',
+    'Download the official EhViewer APK — the best manga comic viewer app for Android. Material Design 3, offline downloads, all flavors. No signup, no ads, no tracking.',
   alternates: { canonical: 'https://ehviewer.io/download' },
 }
 
@@ -28,7 +28,7 @@ export default function DownloadPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       <Navbar />
-      <h1 className="sr-only">Download EhViewer APK — Free Manga Reader for Android</h1>
+      <h1 className="sr-only">Download the Official EhViewer APK — Best Manga Comic Viewer App for Android</h1>
       <div className="pt-10">
         <DownloadCTA downloadFile="EhViewer-1.14.6-default-universal.apk" />
       </div>

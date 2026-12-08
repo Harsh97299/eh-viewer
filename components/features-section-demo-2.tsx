@@ -57,7 +57,7 @@ export default function FeaturesSectionDemo() {
     {
       title: "Free & Open Source",
       description:
-        "EhViewer is completely free, GPL-licensed, and ad-free. Built by the community, for the community — no subscriptions, no paywalls, ever.",
+        "The official EhViewer app is completely free, GPL-licensed, and ad-free. Built by the community, for the community — no subscriptions, no paywalls, ever.",
       icon: <IconCurrencyDollar />,
     },
     {
@@ -83,8 +83,9 @@ export default function FeaturesSectionDemo() {
           Why readers love EhViewer
         </h2>
         <p className="mt-4 text-base text-[#5F6368] max-w-2xl mx-auto">
-          Think of EhViewer as your personal manga command center — built for
-          comfort, speed, and privacy, and powered by the open-source community.
+          Think of EhViewer — the best manga comic viewer app — as your personal
+          manga command center, built for comfort, speed, and privacy, and
+          powered by the open-source community.
         </p>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 relative z-10 py-10 max-w-7xl mx-auto ">

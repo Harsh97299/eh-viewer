@@ -13,14 +13,17 @@ const geist = Geist({
 export const metadata: Metadata = {
   metadataBase: new URL("https://ehviewer.io"),
   title: {
-    default: "EhViewer — Free Manga Reader for Android (iOS Coming Soon)",
+    default: "EhViewer — Best Manga Comic Viewer App for Android (Official App)",
     template: "%s | EhViewer",
   },
   description:
-    "Download EhViewer APK — a free manga & anime comic reader for Android. Huge catalog, offline downloads, zoom reading, custom themes, and privacy-first browsing. iOS coming soon.",
+    "Download the official EhViewer app — the best manga comic viewer app for Android. Huge catalog, offline downloads, zoom reading, custom themes, and privacy-first browsing.",
   keywords: [
     "EhViewer",
     "EhViewer APK",
+    "best manga comic viewer app",
+    "official EhViewer app",
+    "manga comic viewer",
     "manga reader app",
     "anime comic reader",
     "offline manga reader",
@@ -33,9 +36,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    title: "EhViewer — Free Manga Reader for Android (iOS Coming Soon)",
+    title: "EhViewer — Best Manga Comic Viewer App for Android (Official App)",
     description:
-      "Free manga & anime comic reader for Android. Huge catalog, offline downloads, zoom, custom themes, privacy-first. iOS coming soon.",
+      "The official EhViewer app — best manga comic viewer for Android. Huge catalog, offline downloads, zoom, custom themes, privacy-first.",
     siteName: "EhViewer",
     images: [
       {
@@ -48,9 +51,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "EhViewer — Free Manga Reader for Android",
+    title: "EhViewer — Best Manga Comic Viewer App for Android",
     description:
-      "Free manga & anime comic reader for Android. Offline downloads, zoom, custom themes. iOS coming soon.",
+      "Official EhViewer — best manga comic viewer app for Android. Offline downloads, zoom, custom themes.",
     images: ["https://ehviewer.io/launcher_icon-web.png"],
   },
   robots: {
@@ -99,7 +102,7 @@ export default function RootLayout({
                   url: "https://ehviewer.io",
                   name: "EhViewer",
                   description:
-                    "Free open-source manga reader for Android",
+                    "The official EhViewer app — best manga comic viewer app for Android. Free and open-source.",
                 },
                 {
                   "@type": "Organization",

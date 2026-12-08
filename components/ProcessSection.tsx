@@ -127,7 +127,7 @@ export default function ProcessSection() {
             <div className="relative h-full w-full">
               <Image
                 src="/screenshots/screenshots-01.webp"
-                alt="EhViewer app screenshot"
+                alt="EhViewer — best manga comic viewer app screenshot"
                 fill
                 loading="lazy"
                 sizes="(max-width: 768px) 100vw, 50vw"

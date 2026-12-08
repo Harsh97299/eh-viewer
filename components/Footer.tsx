@@ -26,6 +26,8 @@ const navGroups = [
       { label: 'FAQ', href: '/faq' },
       { label: 'Contact', href: '/contact' },
       { label: 'Privacy', href: '/privacy-policy' },
+      { label: 'Terms & Conditions', href: '/terms' },
+      { label: 'DMCA', href: '/dmca' },
     ],
   },
 ]
@@ -57,8 +59,8 @@ export default function Footer() {
               <span className="font-semibold text-[#202124] text-[17px] tracking-tight">EhViewer</span>
             </Link>
             <p className="text-sm text-[#5F6368] leading-relaxed max-w-50">
-              EhViewer — a free, open-source manga reader for Android — iOS coming
-              soon — built by the community.
+              The official EhViewer app — a free, open-source manga comic viewer
+              for Android — iOS coming soon — built by the community.
             </p>
           </div>
 

@@ -9,6 +9,7 @@ import {
   Bug,
 } from 'lucide-react'
 import Image from 'next/image'
+import Link from 'next/link'
 import AnimateIn from './AnimateIn'
 import DownloadFileRow from './DownloadFileRow'
 
@@ -84,7 +85,12 @@ const IOS_REQS = [
 ]
 
 const ANDROID_STEPS = [
-  'Visit Ehviewer.app',
+  <>
+    Visit{' '}
+    <Link href="/" className="text-[#4586F3] font-medium hover:underline">
+      Ehviewer.io
+    </Link>
+  </>,
   'Hit the download button',
   'Download the APK first',
   'Head to Settings → Security → Unknown sources',
@@ -93,7 +99,12 @@ const ANDROID_STEPS = [
 ]
 
 const IOS_STEPS = [
-  'Visit the EhViewer official website',
+  <>
+    Visit the{' '}
+    <Link href="/" className="text-[#4586F3] font-medium hover:underline">
+      EhViewer official website
+    </Link>
+  </>,
   'Hit the download button',
   'Allow your iPhone to accept the profile',
   'Open the Settings app',
@@ -247,7 +258,7 @@ export default function DownloadDetails() {
               <h3 className="text-xl font-bold text-[#202124] mb-6">Installation Guide (Android)</h3>
               <ol className="space-y-4">
                 {ANDROID_STEPS.map((step, i) => (
-                  <li key={step} className="flex gap-3.5 text-[#5F6368]">
+                  <li key={i} className="flex gap-3.5 text-[#5F6368]">
                     <span className="grid place-items-center shrink-0 w-7 h-7 rounded-full bg-[#4586F3] text-white text-[13px] font-semibold">
                       {i + 1}
                     </span>
@@ -323,7 +334,7 @@ export default function DownloadDetails() {
               <h3 className="text-xl font-bold text-[#202124] mb-6">Installation Guide (iOS)</h3>
               <ol className="space-y-3.5">
                 {IOS_STEPS.map((step, i) => (
-                  <li key={step} className="flex gap-3.5 text-[#5F6368]">
+                  <li key={i} className="flex gap-3.5 text-[#5F6368]">
                     <span className="grid place-items-center shrink-0 w-7 h-7 rounded-full bg-[#4586F3] text-white text-[13px] font-semibold">
                       {i + 1}
                     </span>

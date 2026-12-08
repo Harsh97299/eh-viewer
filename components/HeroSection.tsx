@@ -5,6 +5,7 @@ import PhoneMockup from "./PhoneMockup";
 
 type Avatar = {
   src: string;
+  alt: string;
   top: string;
   left?: string;
   right?: string;
@@ -15,6 +16,7 @@ type Avatar = {
 const avatars: Avatar[] = [
   {
     src: "/icons/sailor.webp",
+    alt: "EhViewer manga reader user",
     top: "20%",
     left: "6%",
     duration: 3,
@@ -22,6 +24,7 @@ const avatars: Avatar[] = [
   },
   {
     src: "/icons/girl (1).webp",
+    alt: "EhViewer manga comic viewer fan",
     top: "30%",
     right: "7%",
     duration: 3.5,
@@ -29,6 +32,7 @@ const avatars: Avatar[] = [
   },
   {
     src: "/icons/comic.webp",
+    alt: "manga comic reader",
     top: "58%",
     left: "4%",
     duration: 4,
@@ -36,6 +40,7 @@ const avatars: Avatar[] = [
   },
   {
     src: "/icons/manga.webp",
+    alt: "manga viewer app user",
     top: "65%",
     right: "5%",
     duration: 4.5,
@@ -43,6 +48,7 @@ const avatars: Avatar[] = [
   },
   {
     src: "/icons/anime_2314736.webp",
+    alt: "anime manga fan using EhViewer",
     top: "80%",
     left: "14%",
     duration: 5,
@@ -50,6 +56,7 @@ const avatars: Avatar[] = [
   },
   {
     src: "/icons/anime_6259201.webp",
+    alt: "EhViewer best manga app user",
     top: "42%",
     right: "4%",
     duration: 5.5,
@@ -58,10 +65,10 @@ const avatars: Avatar[] = [
 ];
 
 const socialProofAvatars = [
-  "/icons/avatar.webp",
-  "/icons/avatar (1).webp",
-  "/icons/girl.webp",
-  "/icons/otaku.webp",
+  { src: "/icons/avatar.webp", alt: "EhViewer user" },
+  { src: "/icons/avatar (1).webp", alt: "EhViewer manga reader" },
+  { src: "/icons/girl.webp", alt: "manga comic viewer user" },
+  { src: "/icons/otaku.webp", alt: "EhViewer official app user" },
 ];
 
 export default function HeroSection() {
@@ -91,7 +98,7 @@ export default function HeroSection() {
         <Image
           key={i}
           src={a.src}
-          alt=""
+          alt={a.alt}
           width={64}
           height={64}
           loading="lazy"
@@ -115,10 +122,10 @@ export default function HeroSection() {
             className="text-5xl sm:text-6xl lg:text-7xl font-bold text-[#202124]
                      leading-[1.08] tracking-[-0.02em] mb-6"
           >
-            EhViewer: Read Manga <br className="hidden sm:block" />
-            Anytime,{" "}
+            EhViewer: Best Manga <br className="hidden sm:block" />
+            Comic{" "}
             <span className="text-transparent bg-clip-text bg-linear-to-r from-[#4586F3] via-[#35AA53] to-[#EB4334]">
-              Anywhere.
+              Viewer App.
             </span>
           </h1>
 
@@ -127,9 +134,9 @@ export default function HeroSection() {
             className="text-[#5F6368] text-lg md:text-xl max-w-xl mx-auto lg:mx-0 mb-10 leading-relaxed"
             style={{ animation: "heroFadeInUp 0.6s ease 0.2s both" }}
           >
-            Your next favorite manga adventure starts here. EhViewer packs a
-            huge catalog, offline downloads, zoom-perfect reading, and custom
-            themes into one free,{" "}
+            Your next favorite manga adventure starts here. The official
+            EhViewer app packs a huge catalog, offline downloads, zoom-perfect
+            reading, and custom themes into one free,{" "}
             <Link href="/about" className="text-[#4586F3] hover:underline">
               open-source
             </Link>{" "}
@@ -170,11 +177,11 @@ export default function HeroSection() {
             style={{ animation: "heroFadeIn 0.6s ease 0.45s both" }}
           >
             <div className="flex -space-x-2">
-              {socialProofAvatars.map((src, i) => (
+              {socialProofAvatars.map((avatar, i) => (
                 <Image
                   key={i}
-                  src={src}
-                  alt=""
+                  src={avatar.src}
+                  alt={avatar.alt}
                   width={44}
                   height={44}
                   className="w-11 h-11 rounded-full border-2 border-white shadow-sm object-cover bg-[#F1F3F4]"

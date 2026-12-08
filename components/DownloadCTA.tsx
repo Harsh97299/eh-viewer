@@ -131,7 +131,7 @@ export default function DownloadCTA({ downloadFile }: { downloadFile?: string })
               {/* Text side */}
               <div className="text-center lg:text-left max-w-lg">
                 <p className="text-[#4586F3] text-sm font-semibold tracking-[0.12em] uppercase mb-5">
-                  Ready to Start Reading?
+                  Get the Official App
                 </p>
                 <h2 className="text-4xl md:text-5xl font-bold text-[#202124] leading-tight tracking-tight mb-6">
                   Download{' '}
@@ -140,9 +140,9 @@ export default function DownloadCTA({ downloadFile }: { downloadFile?: string })
                   </span>
                 </h2>
                 <p className="text-[#5F6368] text-[17px] leading-relaxed mb-10">
-                  Every great manga journey begins with a single chapter. EhViewer is a
-                  free, open-source reader with Material Design 3 and Dynamic Color —
-                  no signup, no ads,{' '}
+                  Every great manga journey begins with a single chapter. The official
+                  EhViewer app is a free, open-source manga comic viewer with Material
+                  Design 3 and Dynamic Color — no signup, no ads,{' '}
                   <Link href="/privacy-policy" className="text-[#4586F3] hover:underline">
                     no tracking
                   </Link>

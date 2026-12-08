@@ -13,8 +13,8 @@ const FAQS: { q: string; a: string; cta?: { href: string; label: string } }[] = 
   },
   {
     q: 'Is EhViewer available on the Google Play Store?',
-    a: 'No — EhViewer is not available on the Google Play Store, and that is intentional. EhViewer is a free, open-source application distributed directly to users so that no platform can restrict or remove it based on content policies. To install it, you download the APK file directly from this website, enable "Install from unknown sources" in your Android settings (Settings → Security → Unknown sources or Settings → Apps → Special app access on newer Android versions), and then tap the downloaded file to install. The process takes under two minutes. Once installed, EhViewer updates are announced on GitHub Releases, so you can always check there for the latest version.',
-    cta: { href: '/download', label: 'Get the APK →' },
+    a: 'No — the official EhViewer app is not available on the Google Play Store, and that is intentional. EhViewer is a free, open-source application distributed directly to users so that no platform can restrict or remove it based on content policies. To install it, you download the official APK file directly from this website, enable "Install from unknown sources" in your Android settings (Settings → Security → Unknown sources or Settings → Apps → Special app access on newer Android versions), and then tap the downloaded file to install. The process takes under two minutes. Once installed, EhViewer updates are announced on GitHub Releases, so you can always check there for the latest version.',
+    cta: { href: '/download', label: 'Download the official APK →' },
   },
   {
     q: 'Can I customize my viewing experience?',
@@ -31,8 +31,8 @@ const FAQS: { q: string; a: string; cta?: { href: string; label: string } }[] = 
   },
   {
     q: 'Is EhViewer free?',
-    a: 'EhViewer is completely free — there is no purchase price, no subscription fee, no premium tier, and no in-app purchases of any kind. All features, including offline downloads, advanced search, custom themes, and the full catalog, are available to every user at no cost. EhViewer is licensed under the GNU General Public License v3 (GPLv3), which means it is not only free to use but also free to inspect, modify, and redistribute. The full source code is publicly available on GitHub. There are no advertisements in the app and no monetisation mechanism of any sort. The project is maintained entirely by volunteer contributors who believe that a quality manga reader should be accessible to everyone without financial barriers.',
-    cta: { href: '/download', label: 'Download for free →' },
+    a: 'The official EhViewer app is completely free — there is no purchase price, no subscription fee, no premium tier, and no in-app purchases of any kind. All features, including offline downloads, advanced search, custom themes, and the full catalog, are available to every user at no cost. EhViewer is licensed under the GNU General Public License v3 (GPLv3), which means it is not only free to use but also free to inspect, modify, and redistribute. The full source code is publicly available on GitHub. There are no advertisements in the app and no monetisation mechanism of any sort. The project is maintained entirely by volunteer contributors who believe that a quality manga comic viewer app should be accessible to everyone without financial barriers.',
+    cta: { href: '/download', label: 'Download the official app for free →' },
   },
   {
     q: 'What should I do if EhViewer is not working properly?',
