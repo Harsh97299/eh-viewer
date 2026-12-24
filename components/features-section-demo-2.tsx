@@ -70,7 +70,7 @@ export default function FeaturesSectionDemo() {
   return (
     <section
       id="features-section"
-      className="py-20 bg-white relative overflow-hidden"
+      className="py-12 md:py-16 bg-white relative overflow-hidden"
     >
       {/* Ambient glows */}
       <div className="absolute top-0 left-1/4 w-96 h-96 rounded-full bg-[#4586F3]/12 blur-[120px] pointer-events-none" />
@@ -88,7 +88,7 @@ export default function FeaturesSectionDemo() {
           powered by the open-source community.
         </p>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 relative z-10 py-10 max-w-7xl mx-auto ">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 relative z-10 pt-6 max-w-7xl mx-auto ">
         {features.map((feature, index) => (
           <Feature
             key={feature.title}
@@ -118,7 +118,7 @@ const Feature = ({
   return (
     <div
       className={cn(
-        "flex flex-col lg:border-r py-10 relative group/feature border-[#E8EAED]",
+        "flex flex-col lg:border-r py-5 md:py-8 relative group/feature border-[#E8EAED]",
         (index === 0 || index === 4) && "lg:border-l border-[#E8EAED]",
         index < 4 && "lg:border-b border-[#E8EAED]",
       )}

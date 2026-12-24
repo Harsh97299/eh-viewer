@@ -66,7 +66,7 @@ export default function FaqSection({ limit, showHeading = true }: Props) {
   }
 
   return (
-    <section id="faq" className="bg-surface py-24 px-6">
+    <section id="faq" className="bg-surface py-12 md:py-16 px-6">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -82,7 +82,7 @@ export default function FaqSection({ limit, showHeading = true }: Props) {
             <h2 className="text-3xl md:text-4xl font-bold text-foreground tracking-tight mb-4">
               Frequently asked questions
             </h2>
-            <p className="text-text-muted leading-relaxed mb-12">
+            <p className="text-text-muted leading-relaxed mb-8">
               Quick answers to common questions about EhViewer.
             </p>
           </AnimateIn>

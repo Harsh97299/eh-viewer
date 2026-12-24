@@ -49,7 +49,7 @@ const steps: Step[] = [
 
 export default function ProcessSection() {
   return (
-    <section id="process" className="py-28 px-6 bg-[#F8F9FA] relative overflow-hidden">
+    <section id="process" className="py-12 md:py-16 px-6 bg-[#F8F9FA] relative overflow-hidden">
       {/* Ambient glows */}
       <div className="absolute -top-20 right-1/4 w-96 h-96 rounded-full bg-[#35AA53]/12 blur-[130px] pointer-events-none" />
       <div className="absolute bottom-0 left-1/6 w-80 h-80 rounded-full bg-[#4586F3]/10 blur-[110px] pointer-events-none" />
@@ -57,7 +57,7 @@ export default function ProcessSection() {
 
       <div className="max-w-6xl mx-auto relative z-10">
         {/* Header */}
-        <AnimateIn className="mb-16">
+        <AnimateIn className="mb-10">
           <p className="text-sm font-semibold text-[#4586F3] tracking-[0.12em] uppercase mb-4">
             How to Install
           </p>
@@ -69,7 +69,7 @@ export default function ProcessSection() {
           </h2>
         </AnimateIn>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           {/* Steps */}
           <div className="space-y-10">
             {steps.map((step, i) => (

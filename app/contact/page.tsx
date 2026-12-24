@@ -103,7 +103,7 @@ export default async function ContactPage({
       <Navbar />
       <main className="overflow-x-hidden">
         {/* Hero + form */}
-        <section className="px-6 pt-36 pb-20 relative overflow-hidden">
+        <section className="px-6 pt-28 pb-12 md:pb-16 relative overflow-hidden">
           {/* Ambient glows — multicolor */}
           <div className="absolute -top-10 right-1/4 w-96 h-96 rounded-full bg-blue/20 blur-[130px] pointer-events-none" />
           <div className="absolute bottom-0 left-1/6 w-80 h-80 rounded-full bg-red/15 blur-[110px] pointer-events-none" />
@@ -227,7 +227,7 @@ export default async function ContactPage({
         </section>
 
         {/* GitHub */}
-        <section className="px-6 py-24 bg-surface relative overflow-hidden">
+        <section className="px-6 py-12 md:py-16 bg-surface relative overflow-hidden">
           {/* Ambient glows */}
           <div className="absolute -top-20 right-1/5 w-96 h-96 rounded-full bg-red/8 blur-[130px] pointer-events-none" />
           <div className="absolute bottom-0 left-1/5 w-80 h-80 rounded-full bg-blue/10 blur-[110px] pointer-events-none" />
@@ -246,7 +246,7 @@ export default async function ContactPage({
               </p>
             </AnimateIn>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-14 max-w-3xl mx-auto">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10 max-w-3xl mx-auto">
               {githubCards.map(
                 ({ icon: Icon, title, description, label, href }, i) => (
                   <AnimateIn key={title} delay={i * 100}>

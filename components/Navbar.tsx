@@ -7,6 +7,7 @@ import { Menu, X } from "lucide-react";
 const navLinks = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
+  { label: "Blog", href: "/blog" },
   { label: "FAQ", href: "/faq" },
   { label: "Contact", href: "/contact" },
 ];
@@ -72,7 +73,7 @@ export default function Navbar() {
       <div
         className={`md:hidden overflow-hidden bg-white/95 backdrop-blur-2xl border-b border-[#E8EAED] px-6
                     transition-all duration-300 ease-in-out
-                    ${open ? "max-h-[280px] opacity-100" : "max-h-0 opacity-0"}`}
+                    ${open ? "max-h-[340px] opacity-100" : "max-h-0 opacity-0"}`}
       >
         <div className="py-6 flex flex-col gap-5">
           {navLinks.map((l) => (

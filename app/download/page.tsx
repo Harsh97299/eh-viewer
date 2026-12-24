@@ -29,7 +29,7 @@ export default function DownloadPage() {
       />
       <Navbar />
       <h1 className="sr-only">Download the Official EhViewer APK — Best Manga Comic Viewer App for Android</h1>
-      <div className="pt-10">
+      <div className="pt-16 md:pt-12">
         <DownloadCTA downloadFile="EhViewer-1.14.6-default-universal.apk" />
       </div>
       <DownloadDetails />

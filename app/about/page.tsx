@@ -63,14 +63,14 @@ export default function AboutPage() {
       <Navbar />
       <main className="overflow-x-hidden">
         {/* Hero */}
-        <section className="px-6 pt-36 pb-20 relative overflow-hidden">
+        <section className="px-6 pt-28 pb-12 md:pb-16 relative overflow-hidden">
           {/* Ambient glows — multicolor */}
           <div className="absolute -top-10 right-1/4 w-96 h-96 rounded-full bg-blue/20 blur-[130px] pointer-events-none" />
           <div className="absolute bottom-0 left-1/6 w-80 h-80 rounded-full bg-red/15 blur-[110px] pointer-events-none" />
           <div className="absolute top-1/2 left-1/3 w-72 h-72 rounded-full bg-yellow/12 blur-[100px] pointer-events-none" />
           <div className="absolute top-1/4 right-1/3 w-72 h-72 rounded-full bg-green/10 blur-[110px] pointer-events-none" />
 
-          <div className="max-w-6xl mx-auto relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div className="max-w-6xl mx-auto relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             {/* Copy */}
             <AnimateIn direction="left">
               <p className="text-sm font-semibold text-blue tracking-[0.12em] uppercase mb-4">
@@ -132,7 +132,7 @@ export default function AboutPage() {
         </section>
 
         {/* Core Values */}
-        <section className="px-6 py-24 bg-surface relative overflow-hidden">
+        <section className="px-6 py-12 md:py-16 bg-surface relative overflow-hidden">
           {/* Ambient glows */}
           <div className="absolute -top-20 right-1/5 w-96 h-96 rounded-full bg-red/8 blur-[130px] pointer-events-none" />
           <div className="absolute bottom-0 left-1/5 w-80 h-80 rounded-full bg-blue/10 blur-[110px] pointer-events-none" />
@@ -151,7 +151,7 @@ export default function AboutPage() {
               </p>
             </AnimateIn>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-14">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
               {values.map((value, i) => (
                 <AnimateIn key={value.title} delay={i * 100}>
                   <div
@@ -184,7 +184,7 @@ export default function AboutPage() {
         </section>
 
         {/* Project Timeline */}
-        <section className="px-6 py-24 relative overflow-hidden">
+        <section className="px-6 py-12 md:py-16 relative overflow-hidden">
           <div className="absolute -top-20 left-1/4 w-96 h-96 rounded-full bg-yellow/10 blur-[130px] pointer-events-none" />
 
           <div className="max-w-6xl mx-auto relative z-10">
@@ -197,7 +197,7 @@ export default function AboutPage() {
               </h2>
             </AnimateIn>
 
-            <div className="mt-14 max-w-2xl mx-auto space-y-8">
+            <div className="mt-10 max-w-2xl mx-auto space-y-8">
               {[
                 { year: "2014", title: "EhViewer created", desc: "Hippo Seven builds the original EhViewer as a lightweight Android gallery client." },
                 { year: "2020", title: "NekoInverter fork", desc: "NekoInverter forks the project to modernize the codebase and add Material Design support." },
@@ -226,7 +226,7 @@ export default function AboutPage() {
         </section>
 
         {/* CTA */}
-        <section className="px-6 py-20">
+        <section className="px-6 py-12 md:py-16">
           <div className="max-w-6xl mx-auto">
             <AnimateIn>
               <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-foreground">

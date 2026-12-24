@@ -165,7 +165,7 @@ const changelogConfig = [
 export default function DownloadDetails() {
   return (
     <div className="bg-white">
-      <div className="max-w-6xl mx-auto px-6 pb-24 space-y-20">
+      <div className="max-w-6xl mx-auto px-6 pt-12 pb-16 space-y-14">
         {/* What's new */}
         <AnimateIn>
           <SectionHeading kicker="Release 1.14.6 · Dec 17, 2025" title="What's new in EhViewer">

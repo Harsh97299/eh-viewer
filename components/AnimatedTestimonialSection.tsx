@@ -190,8 +190,7 @@ export const StaggerTestimonials: React.FC = () => {
 
   return (
     <div
-      className="relative w-full overflow-hidden"
-      style={{ height: 600 }}
+      className="relative w-full overflow-hidden h-[510px] sm:h-[600px]"
     >
       {testimonialsList.map((testimonial, index) => {
         const position = testimonialsList.length % 2
@@ -237,13 +236,13 @@ export const StaggerTestimonials: React.FC = () => {
 
 export default function AnimatedTestimonialSection() {
   return (
-    <section id="testimonials" className="py-28 px-6 bg-white relative overflow-hidden">
+    <section id="testimonials" className="pt-12 pb-8 md:pt-16 md:pb-12 px-6 bg-white relative overflow-hidden">
       {/* Ambient glows */}
       <div className="absolute top-0 left-1/3 w-96 h-96 rounded-full bg-[#4586F3]/12 blur-[130px] pointer-events-none" />
       <div className="absolute bottom-0 right-1/4 w-80 h-80 rounded-full bg-[#EB4334]/10 blur-[110px] pointer-events-none" />
       <div className="absolute top-1/2 left-1/6 w-64 h-64 rounded-full bg-[#35AA53]/8 blur-[90px] pointer-events-none" />
 
-      <div className="max-w-6xl mx-auto text-center mb-12 relative z-10">
+      <div className="max-w-6xl mx-auto text-center mb-4 relative z-10">
         <p className="text-sm font-semibold text-[#4586F3] tracking-[0.12em] uppercase mb-4">
           Reviews
         </p>

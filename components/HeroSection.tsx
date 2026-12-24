@@ -7,18 +7,22 @@ type Avatar = {
   src: string;
   alt: string;
   top: string;
-  left?: string;
-  right?: string;
+  right: string;
+  wideOnly?: boolean; // needs the side margin of a wide screen
   duration: number;
   delay: number;
 };
+
+// Sits in the gap between the text and the phone, whatever the screen width.
+const besidePhone = (px: number) =>
+  `calc(max(24px, 50% - 576px) + ${px}px)`;
 
 const avatars: Avatar[] = [
   {
     src: "/icons/sailor.webp",
     alt: "EhViewer manga reader user",
     top: "20%",
-    left: "6%",
+    right: besidePhone(290),
     duration: 3,
     delay: 0,
   },
@@ -27,6 +31,7 @@ const avatars: Avatar[] = [
     alt: "EhViewer manga comic viewer fan",
     top: "30%",
     right: "7%",
+    wideOnly: true,
     duration: 3.5,
     delay: 0.3,
   },
@@ -34,7 +39,7 @@ const avatars: Avatar[] = [
     src: "/icons/comic.webp",
     alt: "manga comic reader",
     top: "58%",
-    left: "4%",
+    right: besidePhone(325),
     duration: 4,
     delay: 0.6,
   },
@@ -43,6 +48,7 @@ const avatars: Avatar[] = [
     alt: "manga viewer app user",
     top: "65%",
     right: "5%",
+    wideOnly: true,
     duration: 4.5,
     delay: 0.9,
   },
@@ -50,7 +56,7 @@ const avatars: Avatar[] = [
     src: "/icons/anime_2314736.webp",
     alt: "anime manga fan using EhViewer",
     top: "80%",
-    left: "14%",
+    right: besidePhone(290),
     duration: 5,
     delay: 1.2,
   },
@@ -59,6 +65,7 @@ const avatars: Avatar[] = [
     alt: "EhViewer best manga app user",
     top: "42%",
     right: "4%",
+    wideOnly: true,
     duration: 5.5,
     delay: 1.5,
   },
@@ -75,7 +82,7 @@ export default function HeroSection() {
   return (
     <section
       className="relative min-h-screen flex flex-col items-center justify-center
-                 pt-28 pb-20 px-6 overflow-hidden bg-white"
+                 pt-28 pb-12 md:pb-16 px-6 overflow-hidden bg-white"
     >
       {/* Background ambient glows — multicolor */}
       <div className="absolute top-1/4 left-1/6 w-150 h-150 rounded-full bg-[#4586F3]/20 blur-[140px] -z-10 pointer-events-none" />
@@ -102,11 +109,10 @@ export default function HeroSection() {
           width={64}
           height={64}
           loading="lazy"
-          className="absolute hidden lg:block w-16 h-16 rounded-full object-cover bg-white
-                     border-[3px] border-white shadow-[0_8px_24px_rgba(0,0,0,0.10)]"
+          className={`absolute hidden ${a.wideOnly ? "2xl:block" : "xl:block"} w-16 h-16 rounded-full object-cover bg-white
+                     border-[3px] border-white shadow-[0_8px_24px_rgba(0,0,0,0.10)]`}
           style={{
             top: a.top,
-            left: a.left,
             right: a.right,
             animation: `floatY10 ${a.duration}s ease-in-out ${a.delay}s infinite`,
           }}
@@ -176,7 +182,7 @@ export default function HeroSection() {
             className="flex items-center justify-center lg:justify-start gap-3"
             style={{ animation: "heroFadeIn 0.6s ease 0.45s both" }}
           >
-            <div className="flex -space-x-2">
+            <div className="flex shrink-0 -space-x-2">
               {socialProofAvatars.map((avatar, i) => (
                 <Image
                   key={i}
@@ -188,7 +194,7 @@ export default function HeroSection() {
                 />
               ))}
             </div>
-            <p className="text-sm text-[#5F6368]">
+            <p className="text-left text-sm text-[#5F6368]">
               <span className="font-bold text-[#202124]">2M+</span> readers
               reading with EhViewer worldwide
             </p>

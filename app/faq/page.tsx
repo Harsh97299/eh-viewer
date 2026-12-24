@@ -26,7 +26,7 @@ export default function FAQPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       <Navbar />
-      <main className="overflow-x-hidden pt-12">
+      <main className="overflow-x-hidden pt-16 md:pt-12">
         <h1 className="sr-only">EhViewer FAQ — Frequently Asked Questions</h1>
         <FAQSection />
       </main>

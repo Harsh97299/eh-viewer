@@ -27,7 +27,7 @@ export default function PrivacyPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       <Navbar />
-      <main className="min-h-screen bg-white text-[#202124] px-6 py-24">
+      <main className="min-h-screen bg-white text-[#202124] px-6 pt-28 pb-16">
         <div className="max-w-3xl mx-auto">
           <h1 className="text-3xl font-bold tracking-tight">Privacy Policy</h1>
           <p className="mt-2 text-sm text-[#80868B]">

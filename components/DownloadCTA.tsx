@@ -25,7 +25,7 @@ function AndroidButton({ downloadFile }: { downloadFile?: string }) {
 
 export default function DownloadCTA({ downloadFile }: { downloadFile?: string }) {
   return (
-    <section id="download" className="py-16 px-6 bg-[#F8F9FA]">
+    <section id="download" className="py-12 md:py-16 px-6 bg-[#F8F9FA]">
       <div className="max-w-6xl mx-auto">
         <AnimateIn>
           <div

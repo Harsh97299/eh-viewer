@@ -41,15 +41,15 @@ const copyrightLines = [
 
 export default function Footer() {
   return (
-    <footer className="bg-[#F8F9FA] border-t border-[#E8EAED] py-16 px-6 relative overflow-hidden">
+    <footer className="bg-[#F8F9FA] border-t border-[#E8EAED] py-12 px-6 relative overflow-hidden">
       {/* Ambient glows */}
       <div className="absolute top-0 left-1/4 w-80 h-80 rounded-full bg-[#4586F3]/8 blur-[120px] pointer-events-none" />
       <div className="absolute bottom-0 right-1/3 w-64 h-64 rounded-full bg-[#EB4334]/6 blur-[100px] pointer-events-none" />
 
       <div className="max-w-6xl mx-auto relative z-10">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-14">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 mb-10">
           {/* Brand column */}
-          <div>
+          <div className="col-span-2 md:col-span-1">
             <Link href="/" className="inline-flex items-center gap-2 mb-5">
               <img
                 src="/launcher_icon-web.svg"
@@ -58,7 +58,7 @@ export default function Footer() {
               />
               <span className="font-semibold text-[#202124] text-[17px] tracking-tight">EhViewer</span>
             </Link>
-            <p className="text-sm text-[#5F6368] leading-relaxed max-w-50">
+            <p className="text-sm text-[#5F6368] leading-relaxed md:max-w-50">
               The official EhViewer app — a free, open-source manga comic viewer
               for Android — iOS coming soon — built by the community.
             </p>

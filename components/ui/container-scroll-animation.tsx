@@ -36,7 +36,7 @@ export const ContainerScroll = ({
 
   return (
     <div
-      className="flex items-center justify-center relative p-2 md:p-20"
+      className="flex items-center justify-center relative p-2 md:px-20 md:py-12"
       ref={containerRef}
     >
       <div
